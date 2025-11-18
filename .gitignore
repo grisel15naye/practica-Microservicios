@@ -1,0 +1,20 @@
+# Maven
+target/
+**/target/
+
+# Gradle
+build/
+**/build/
+
+# IntelliJ / VSCode
+.idea/
+*.iml
+out/
+.vscode/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
